@@ -1,6 +1,6 @@
 cask "bragi" do
-  version "0.2.3"
-  sha256 "0242569b9ad93f84e16d665b9e4ef67f90878253756e89a27461ab2af4393d4b"
+  version "0.2.5"
+  sha256 "888fce4a56ed33783ea76eda059b2cfc0ac390512367e33fda6ee6ad0ad48c85"
 
   url "https://github.com/Fiction000/bragi/releases/download/v#{version}/Bragi-#{version}-arm64.dmg",
       verified: "github.com/Fiction000/bragi/"
