@@ -1,8 +1,8 @@
 class Bragi < Formula
   desc "Local-first editorial CMS and decision ledger for human-agent co-writing"
   homepage "https://github.com/Fiction000/bragi"
-  url "https://github.com/Fiction000/bragi/releases/download/v0.2.4/bragi-cms-0.2.4.tgz"
-  sha256 "781851f94953453bfa3897b31127c95d5d2ea3ae7c2f0589b6c97e6f6ac00e41"
+  url "https://github.com/Fiction000/bragi/releases/download/v0.2.5/bragi-cms-0.2.5.tgz"
+  sha256 "9be3af99840fa8f2df154549448a11a4345c47732277689c4bcd3aaba9b6bfde"
   license "MIT"
 
   depends_on "node"
